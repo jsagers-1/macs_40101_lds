@@ -15,6 +15,8 @@ macs_40101_lds/
 │   ├── wives_scraper.py                # scrapes the published wife tables into Excel
 │   └── lds_wives.xlsx                  # scraper output: leader × wife matrix and wife details
 │
+├── wives_scraper.py                    # pdf scraper to collect starting data
+|
 └── project/                            # analysis and write-up
     ├── final_project_sagers.Rmd        # code, written analysis and citations
     ├── final_project_sagers.pdf        # knitted output
