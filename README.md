@@ -3,7 +3,7 @@
 This repository contains the data, code and files for my final short project (Option 2A) for MACS 40101: Social Network Analysis, Fall 2026. I collect new network data on the plural marriages of the Latter-day Saint leaders. The network has 226 people (13 men and 213 women) and 231 documented marriages or sealings.
 
 ## Repository Structure
-
+Replication data, papers, and files can be found throughout the repository. To see the data collection process, view Section 1 in `final_project_sagers.Rmd`.
 ```
 macs_40101_lds/
 ├── data/                               # network data (IDs 1–226 match across all files)
@@ -20,6 +20,7 @@ macs_40101_lds/
 └── project/                            # analysis and write-up
     ├── final_project_sagers.Rmd        # code, written analysis and citations
     ├── final_project_sagers.pdf        # knitted output
+    ├── final_project_sagers.R          # R file with only the project's code
     └── references.bib                  # bibliography
 ```
 
